@@ -4,6 +4,6 @@ The Prodiguer messaging platform is a distributed computing environment based up
 
 # Applications
 
-### [Monitoring](https://github.com/Prodiguer/prodiguer-docs/wiki/messaging/apps/monitoring)
+### [Monitoring](https://github.com/Prodiguer/prodiguer-docs/wiki/messaging-monitoring)
 
 The Prodiguer simulation monitoring application  
