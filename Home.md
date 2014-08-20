@@ -8,4 +8,6 @@ At the interface between researchers and data, the PRODIGUER team is part of the
 
 The PRODIGUER working team also provides support and assistance in the analysis of data by developing and updating various tools within the reach of researchers.
 
-## Messaging Platform
+## [Messaging Platform](https://github.com/Prodiguer/prodiguer-docs/wiki/messaging)
+
+The PRODIGUER messaging platform supports the development of distributed computing applications in the areas of simulation monitoring and metrics.
