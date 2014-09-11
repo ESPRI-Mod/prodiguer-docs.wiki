@@ -1,4 +1,4 @@
-The supported set of Simulation Monitoring message types are as follows:
+The set of supported Simulation Monitoring message types are defined below.  The message codes are defined within a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type_monitoring.json).
 
 [0000 - Simulation initialisation (FirstInitialize)](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-0000)
 
