@@ -7,3 +7,5 @@ The RIA is constructed as a single HTML page which is rendered by an embedded ja
 * [lodash](http://lodash.com/) - a functional programming utility library
 * [jquery](http://jquery.com/) - a cross browser general purpose utility library
 * [backbone](http://backbonejs.org/) - a [Model View Controller](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) (MVC) framework
+* [bootstrap](http://getbootstrap.com/) - a front-end development framework for building responsive modern websites
+
