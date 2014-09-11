@@ -1,7 +1,7 @@
 ### Overview
 The web application is built as a [rich internet application](http://en.wikipedia.org/wiki/Rich_Internet_application) (RIA) that interacts with a [RESTful web service ](http://en.wikipedia.org/wiki/Web_service) (API).  The RIA pulls information from the API whenever needed, e.g. at startup or in response to user interaction.  The RIA recieves notifications from the API whenever appropriate, e.g. whenever a simulation starts or ends.  
 
-Thus it will be observed that the communication channel between the RIA and API is 2-way, i..e push and pull.  As a result the RIA can be considered to be a so-called real time application that describes very low latency between a simulation event being fired at a computing centre and the RIA receiving notification of the event. 
+Thus it will be observed that the communication channel between the RIA and API is 2-way, i..e push and pull.  As a result the RIA can be considered to be a real time application exhibiting very low latency between a simulation event being fired from a computing centre and the RIA receiving the event notification. 
 
 ### Technology Stack
 The RIA is constructed as a single HTML page which is rendered by an embedded javascript application and is styled via CSS stylesheets.  The RIA leverages the following 3rd party plugins: 
