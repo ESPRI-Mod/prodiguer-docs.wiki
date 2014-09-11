@@ -30,5 +30,4 @@
 * **startDate** - date upon which the logical simulation starts 
 
 ### Attachments
-* **config card - simulation configuration card
-
+* **config card** - the simulation .ini configuration file
