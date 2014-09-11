@@ -2,7 +2,9 @@ The following fields are considered standard and MUST be included with each mess
 
 * **msgApplication** - the messaging application (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_application.json))
 
-* **msgCode** - the message type (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type.json))
+* **msgCode** - the message type.  This is validated against the following controlled vocabularies:
+[internal message types](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type_internal.json))
+[monitoring message types](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type_monitoring.json))
 
 * **msgProducer** - the message producer (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_producer.json))
 
