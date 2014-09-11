@@ -1,6 +1,6 @@
 # Introduction
 
-The Prodiguer messaging platform is a distributed computing environment based upon the Advanced Message Queue Protocol (AMPQ).  A network of AMPQ servers support the dispatch and processing of messages
+The Prodiguer messaging platform is a distributed computing environment based upon the Advanced Message Queue Protocol (AMPQ).  A network of AMPQ servers support the dispatch and processing of messages.  A message consists of a header and content, headers contain standardised fields whereas content is specific to each application.
 
 # Applications
 
