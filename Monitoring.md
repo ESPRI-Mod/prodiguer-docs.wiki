@@ -7,4 +7,4 @@ Received messages are persisted and drive downstream applications such as the Si
 The dictionary of supported message types is defined [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Dictionary). 
 
 ### Web Application
-Details of the monitoring web application can be found [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Web-Application). 
+The web application can be accessed from [here](https://prodiguer-test-web.ipsl.fr/static/app.html).  Design details of the monitoring web application can be found [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Web-Application). 
