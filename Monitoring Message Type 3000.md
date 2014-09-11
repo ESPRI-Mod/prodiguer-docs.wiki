@@ -11,6 +11,8 @@ PopStack - a command has been successfully executed.
 
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
+* **nesting** - the execution depth of the current call tree
+
 * **simid** - the operator assigned simulation id
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
