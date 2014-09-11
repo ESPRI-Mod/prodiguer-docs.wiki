@@ -5,3 +5,5 @@ The web application is built as a [rich internet application](http://en.wikipedi
 
 The RIA is constructed as a single HTML page which is rendered by an embedded javascript application and is styled via CSS stylesheets.  The RIA leverages the following 3rd party plugins: 
 * [lodash](http://lodash.com/) - a functional programming utility library
+* [jquery](http://jquery.com/) - a cross browser general purpose utility library
+* [backbone](http://backbonejs.org/) - a [Model View Controller](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) (MVC) framework
