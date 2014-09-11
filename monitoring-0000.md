@@ -1,0 +1,34 @@
+### Standard Fields
+[Defined here](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+### Custom Fields
+
+* **activity** - simulation activity (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/shared_activity.json))
+
+* **centre** - the computing centre where simulation is being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node.json))
+
+* **cumulPeriod** - ???
+
+* **endDate** - date upon which the logical simulation ends 
+
+* **experiment** - experiment being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_experiment.json))
+
+* **login** - computing centre operator login under which the simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_login.json))
+
+* **machine** - computing centre machine upon which simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_machine.json))
+
+* **model** - the climate model being executed (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_model.json))
+
+* **name** - the operator assigned simulation name
+
+* **simid** - the operator assigned simulation id
+
+* **simuid** - the simulation universally unique identifier
+
+* **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_simulation_space.json))
+
+* **startDate** - date upon which the logical simulation starts 
+
+### Attachments
+* **config card - simulation configuration card
+
