@@ -4,9 +4,9 @@ The Prodiguer messaging platform is a distributed computing environment based up
 
 # Applications
 
-### [Simulation Monitoring](https://github.com/Prodiguer/prodiguer-docs/wiki/monitoring)
+### [Monitoring](https://github.com/Prodiguer/prodiguer-docs/wiki/monitoring)
 
-During simulation execution the libligcm runtime environment dispatches simulation mointoring messages to the central Prodiguer MQ server.  Recieved messages drive downstream applications such as the Simulation Monitoring web application or the Supervisor machine intelligence application.
+During simulation execution the libligcm runtime environment dispatches simulation monitoring messages to the central Prodiguer MQ server.  Recieved messages drive downstream applications such as the Simulation Monitoring web application or the Supervisor machine intelligence application.
 
 ### [Simulation Environment Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/environemt-metrics)
 
