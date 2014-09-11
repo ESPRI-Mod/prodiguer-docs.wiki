@@ -1,4 +1,4 @@
-The set of Prodiguer simulation monitoring message types are as follows:
+The supported set of Simulation Monitoring message types are as follows:
 
 [0000 - Simulation initialisation (FirstInitialize)](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-0000)
 
