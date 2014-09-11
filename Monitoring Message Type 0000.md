@@ -26,8 +26,6 @@ Simulation initialisation (FirstInitialize).
 
 * **nesting** - the execution depth of the current call tree
 
-* **simid** - the operator assigned simulation id
-
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 * **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_simulation_space.json))
