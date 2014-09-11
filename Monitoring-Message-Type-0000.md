@@ -16,6 +16,8 @@ Simulation initialisation (FirstInitialize).
 
 * **experiment** - experiment being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_experiment.json))
 
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
 * **login** - computing centre operator login under which the simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_login.json))
 
 * **machine** - computing centre machine upon which simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_machine.json))
