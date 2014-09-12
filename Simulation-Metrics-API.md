@@ -22,5 +22,9 @@
 [Add-Request](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)  
 [Add-Response](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)  
 [Add-Response-Error](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)  
+
+[Delete-Request](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)  
+[Delete-Response](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)  
+[Delete-Response-Error](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)  
   
 
