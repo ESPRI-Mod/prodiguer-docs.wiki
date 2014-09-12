@@ -10,10 +10,10 @@ Content-Type = application/json
 ### Example HTTP Request payload
 See [here](https://github.com/Prodiguer/prodiguer-shell/blob/master/ops/resources/test_files/metric/HISTA2_K1.json).
 
-### Response
-The endpoint will return a json encoded response.  If the operation was successful then the response body will be:  
+### HTTP Response
+The endpoint will return a json encoded response.  If the operation was **successful** then the response body will be:  
 * {status: 0}.  
-If the operation was unsuccessful then the response will be:
+If the operation was **unsuccessful** then the response will be:  
 * {status: -1, error: "An error message"}
 
 
