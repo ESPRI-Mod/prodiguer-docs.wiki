@@ -11,7 +11,12 @@ prodiguer metric-delete-lines LINE-ID
 
 ### HTTP Interface
 **Endpoint**  
-POST  /api/1/metric/delete?group=GROUP-ID  
+POST  /api/1/metric/delete_lines
+Content-Encoding = UTF-8
+Content-Type = application/json 
+
+**Request**  
+Example request body is found [here](https://raw.githubusercontent.com/Prodiguer/prodiguer-shell/master/ops/resources/test_files/metric/api-delete-lines-payload.json).
 
 **Response**  
 The endpoint will return a json encoded response.  
