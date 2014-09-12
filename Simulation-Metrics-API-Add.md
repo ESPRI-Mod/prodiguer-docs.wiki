@@ -4,7 +4,9 @@ The **Add** method supports uploading a metric batch to the back-end database.  
 
 ### Command Line Interface
 The Add method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:  
-```prodiguer metric-add PATH-TO-METRIC-FILE```
+```
+prodiguer metric-add PATH-TO-METRIC-FILE
+```
 
 ### HTTP Endpoint
 POST  /api/1/metric/add  
