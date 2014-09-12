@@ -8,7 +8,7 @@
 
 [Fetch](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch)
 
-[Fetch-Headers](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch-Headers) 
+[Fetch-Columns](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch-Columns) 
 
 [Fetch-Count](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch-Count) 
 
