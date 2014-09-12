@@ -18,4 +18,4 @@
  
 ### Command Line Interface
 
-The API functions can be invoked from the command line by install the Prodiguer shell and then running the appropriate command.
+The API functions can be invoked from the command line by [installing the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then running the appropriate command.
