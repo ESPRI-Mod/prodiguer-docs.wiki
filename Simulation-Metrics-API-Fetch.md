@@ -11,7 +11,6 @@ prodiguer metric-fetch GROUP-ID
 ### HTTP Interface
 GET  /api/1/metric/fetch?group=GROUP-ID  
 
-[Example Request Payload](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/request-payload-fetch.json)  
 [Example Response (Success)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-success-fetch.json)  
 [Example Response (Error)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-error-fetch.json)  
 
