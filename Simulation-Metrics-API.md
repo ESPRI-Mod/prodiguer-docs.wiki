@@ -16,3 +16,6 @@
 
 [List](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-List)
  
+### Command Line Interface
+
+The API functions can be invoked from the command line by install the Prodiguer shell and then running the appropriate command.
