@@ -1,6 +1,6 @@
 ### Overview
 
-The **List** method supports the retrieval of the set of metric group names stored in the backend database.  This supports the use case whereby a user wishes to discover metrics.  
+The **List** method supports the retrieval of the set of metric group names stored in the backend database.  This supports metrics discovery use cases.  
 
 ### Command Line Interface
 The List method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:  
