@@ -9,17 +9,11 @@ prodiguer metric-fetch GROUP-ID
 ```
 
 ### HTTP Interface
-**Endpoint**  
 GET  /api/1/metric/fetch?group=GROUP-ID  
 
-**Response**  
-The endpoint will return a json encoded response.  
-
-Successful response body can be found [here](https://raw.githubusercontent.com/Prodiguer/prodiguer-shell/master/ops/resources/test_files/metric/api-fetch-response.json).
-  
-
-Unsuccessful response body will be:  
-* {status: 1, error: "An error message"}
+[Example Request Payload](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/request-payload-add.json)  
+[Example Response (Success)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-success-add.json)  
+[Example Response (Error)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-error-add.json)  
 
 
 
