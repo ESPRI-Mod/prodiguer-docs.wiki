@@ -1,4 +1,4 @@
-The Simulation Metrics API supports the following methods:
+### Supported Functions  
 
 [Add](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)
 
