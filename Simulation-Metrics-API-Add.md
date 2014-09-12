@@ -9,7 +9,7 @@ prodiguer metric-add PATH-TO-METRIC-FILE
 ```
 
 ### HTTP Interface  
-**Endpoint**
+**Endpoint**  
 POST  /api/1/metric/add  
 Content-Encoding = UTF-8  
 Content-Type = application/json  
