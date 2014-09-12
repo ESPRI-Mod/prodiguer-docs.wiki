@@ -3,7 +3,7 @@
 The **Add** method supports uploading a metric batch to the back-end database.  The batch is appended to the set of metrics already persisted in the database.  Note that there are no checks for duplicate entries on the server side.  Each metric within the batch must have the same number of keys and the keys must be in the same order, if this is not the case then the API will return an error.
 
 ### Command Line Interface
-The Add method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:
+The Add method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:  
 **prodiguer metric-add PATH-TO-METRIC-FILE**
 
 ### HTTP Endpoint
