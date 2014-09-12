@@ -1,6 +1,6 @@
 ### Overview
 
-The **Delete** method supports delete a group of metrics from the back-end database.  All metrics associated with the group are deleted as well as the group itself.  An error is reported if the group does not exist.
+The **Delete** method supports the deletion of a group of metrics from the back-end database.  All metrics associated with the group are deleted as well as the group itself.  An error is reported if the group does not exist.
 
 ### Command Line Interface
 The Delete method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:  
