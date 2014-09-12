@@ -9,10 +9,10 @@ prodiguer metric-delete GROUP-ID
 ```
 
 ### HTTP Interface
-**Endpoint**
+**Endpoint**  
 POST  /api/1/metric/delete?group=GROUP-ID  
 
-**Response**
+**Response**  
 The endpoint will return a json encoded response.  
 
 Successful response body will be:  
