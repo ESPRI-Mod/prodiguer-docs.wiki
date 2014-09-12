@@ -17,7 +17,7 @@ Successful response body will be:
 * {status: 0}.  
 
 Unsuccessful response body will be:  
-* {status: -1, error: "An error message"}
+* {status: 1, error: "An error message"}
 
 
 
