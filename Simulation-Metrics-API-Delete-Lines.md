@@ -7,7 +7,7 @@ The Delete-Lines method can be invoked from the command line.  [Install the Prod
 ```
 prodiguer metric-delete-lines LINE-ID
 ```
-**Note** that the LINE-ID parameter can be used to delete either an individual line or a batch of lines.  To delete a batch of lines simply pass in the set of line ID's seperated by a hyphen, e.g. 123-5460-967.
+**Note** the LINE-ID parameter can be either a single line identifier (e.g. 5460) or a batch of line identifiers separated by a hyphen (e.g. 123-5460-967).
 
 ### HTTP Interface
 **Endpoint**  
