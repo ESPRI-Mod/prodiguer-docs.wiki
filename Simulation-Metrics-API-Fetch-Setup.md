@@ -15,7 +15,7 @@ GET  /api/1/metric/fetch_setup?group=GROUP-ID
 **Response**  
 The endpoint will return a json encoded response.  
 
-Successful response body can be found [here](https://raw.githubusercontent.com/Prodiguer/prodiguer-shell/master/ops/resources/test_files/metric/api-fetch-response.json).
+Successful response body can be found [here](https://github.com/Prodiguer/prodiguer-shell/blob/master/ops/resources/test_files/metric/api-fetch-setup-response.json).
   
 
 Unsuccessful response body will be:  
