@@ -9,17 +9,10 @@ prodiguer metric-list
 ```
 
 ### HTTP Interface
-**Endpoint**  
 GET  /api/1/metric/list  
 
-**Response**  
-The endpoint will return a json encoded response.  
-
-Successful response body will be:  
-* {status: 0, groups: ["group-1", "group-2", "group-3" ...etc]}.  
-
-Unsuccessful response body will be:  
-* {status: 1, error: "An error message"}
+[Example Response (Success)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-success-list.json)  
+[Example Response (Error)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-error-list.json) 
 
 
 
