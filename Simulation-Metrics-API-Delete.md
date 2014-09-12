@@ -8,10 +8,11 @@ The Delete method can be invoked from the command line.  [Install the Prodiguer 
 prodiguer metric-delete GROUP-ID
 ```
 
-### HTTP Endpoint
+### HTTP Interface
+**Endpoint**
 POST  /api/1/metric/delete?group=GROUP-ID  
 
-### HTTP Response
+**Response**
 The endpoint will return a json encoded response.  
 
 Successful response body will be:  
