@@ -11,3 +11,6 @@ The PRODIGUER working team also provides support and assistance in the analysis 
 ## [Messaging Platform](https://github.com/Prodiguer/prodiguer-docs/wiki/messaging)
 
 The PRODIGUER messaging platform supports the development of distributed computing applications in the areas of simulation monitoring and metrics.
+
+## Simulation Metrics
+The PRODIGUER web service API supports the persistence, validation and filtering of simulation metrics.  This permits 3rd parties to construct online user interfaces without the need for back-end infrastructure.
