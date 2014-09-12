@@ -5,7 +5,7 @@ The **Delete Lines** method supports the deletion of individual lines within a g
 ### Command Line Interface
 The Delete-Lines method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:  
 ```
-prodiguer metric-deletelines LINE-ID
+prodiguer metric-delete-lines LINE-ID
 ```
 **Note** that the LINE-ID parameter can be used to delete either an individual line or a batch of lines.  To delete a batch of lines simply pass in the set of line ID's seperated by a hyphen, e.g. 123-5460-967.
 
