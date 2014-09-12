@@ -17,5 +17,12 @@
 [List](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-List)
 
 
+### HTTP Request / Response examples
 
+[Add-Request](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)
+
+[Add-Response](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)
+
+[Add-Response-Error](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Add)
+  
 
