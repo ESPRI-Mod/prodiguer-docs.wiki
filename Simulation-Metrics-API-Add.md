@@ -8,15 +8,16 @@ The Add method can be invoked from the command line.  [Install the Prodiguer she
 prodiguer metric-add PATH-TO-METRIC-FILE
 ```
 
-### HTTP Endpoint
+### HTTP Interface  
+**Endpoint**
 POST  /api/1/metric/add  
 Content-Encoding = UTF-8  
 Content-Type = application/json  
 
-### Example HTTP Request payload
+**Example Request payload**  
 See [here](https://github.com/Prodiguer/prodiguer-shell/blob/master/ops/resources/test_files/metric/HISTA2_K1.json).
 
-### HTTP Response
+**Response**  
 The endpoint will return a json encoded response.  
 
 Successful response body will be:  
