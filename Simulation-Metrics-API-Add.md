@@ -13,6 +13,6 @@ POST  /api/1/metric/add
 Content-Encoding = UTF-8  
 Content-Type = application/json  
 
-[Example Request](https://github.com/Prodiguer/prodiguer-shell/blob/master/ops/resources/test_files/metric/HISTA2_K1.json)  
-[Example Response](https://github.com/Prodiguer/prodiguer-shell/blob/master/ops/resources/test_files/metric/HISTA2_K1.json)  
-[Example Response (Error)](https://github.com/Prodiguer/prodiguer-shell/blob/master/ops/resources/test_files/metric/HISTA2_K1.json)    
+[Example Request Payload](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/request-payload-add.json)  
+[Example Response](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-success-add.json)  
+[Example Response (Error)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-error-add.json)    
