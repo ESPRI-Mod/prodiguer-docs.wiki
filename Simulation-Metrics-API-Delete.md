@@ -9,17 +9,10 @@ prodiguer metric-delete GROUP-ID
 ```
 
 ### HTTP Interface
-**Endpoint**  
 POST  /api/1/metric/delete?group=GROUP-ID  
 
-**Response**  
-The endpoint will return a json encoded response.  
-
-Successful response body will be:  
-* {status: 0}.  
-
-Unsuccessful response body will be:  
-* {status: 1, error: "An error message"}
+[Example Response (Success)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-success-delete.json)  
+[Example Response (Error)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-error-delete.json)  
 
 
 
