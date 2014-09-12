@@ -9,17 +9,10 @@ prodiguer metric-fetch-count GROUP-ID
 ```
 
 ### HTTP Interface
-**Endpoint**  
 GET  /api/1/metric/fetch_count?group=GROUP-ID  
 
-**Response**  
-The endpoint will return a json encoded response.  
-
-Successful response body will be:  
-* {status: 0, count: NUMBER-OF-LINES}.  
-
-Unsuccessful response body will be:  
-* {status: 1, error: "An error message"}
+[Example Response (Success)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-success-fetch-count.json)  
+[Example Response (Error)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/response-error-fetch-count.json) 
 
 
 
