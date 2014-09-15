@@ -14,7 +14,7 @@
 
 [Fetch-Setup](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch-Setup)
 
-[List](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-List)
+[Fetch-List](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch-List)
  
 ### Command Line Interface
 
