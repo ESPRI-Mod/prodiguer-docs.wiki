@@ -4,7 +4,7 @@ Welcome to the PRODIGUER docs main page. You will find here public technical inf
 
 The PRODIGUER working team designs, develops and deploys applications to support research teams from the Institute Pierre Simon Laplace. These tools are intended to facilitate the distribution, access and analysis of international climate data.
 
-At the interface between researchers and data, the PRODIGUER team is part of the Earth System Grid Federation (ESG-F) which controls the distribution of global climate data. We manage deployment and maintenance of french datanodes odes and raise the needs of french scientists on the forefront of the international discussions.
+At the interface between researchers and data, the PRODIGUER team is part of the Earth System Grid Federation (ESG-F) which supports the distribution of global climate data. We support (and for some manage) deployment and maintenance of french datanodes odes and raise the needs of french scientists on the forefront of the international discussions.
 
 The PRODIGUER working team also provides support and assistance in the analysis of data by developing and updating various tools within the reach of researchers.
 
