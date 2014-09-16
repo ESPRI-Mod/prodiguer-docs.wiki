@@ -15,7 +15,7 @@ Synchro-data is a Python program supporting efficient discovery/authentication/d
 A set of specialized tools design to streamline and to ease analysis of data coming from the ESGF distributed digital repositories (efficient verification and compliant rewrite of time axis, detection of overlapping files, fast selection of available files based on user specifications ...
 
 ## [Messaging Platform](https://github.com/Prodiguer/prodiguer-docs/wiki/messaging)
-The PRODIGUER messaging platform supports the development of distributed computing applications in the areas of simulation monitoring and metrics.
+The PRODIGUER messaging platform supports the development of climate simulation downstream applications by providing a messaging transport and persistence layer. Current focuses are on simulation robustness and metrics collections.
 
 ## [Simulation Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics)
-The PRODIGUER web service API supports the persistence, validation and filtering of simulation metrics.  This permits 3rd parties to construct online user interfaces without the need for back-end infrastructure.
+The PRODIGUER web service API supports the persistence, validation and filtering of simulation metrics. This permits 3rd parties to construct online user interfaces without the need for back-end infrastructure.
