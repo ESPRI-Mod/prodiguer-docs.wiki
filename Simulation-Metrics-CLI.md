@@ -1,6 +1,6 @@
 ### Command Line Interface
 
-The API functions can be invoked from the command line by [installing the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then running the appropriate command.
+The [API](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API) functions can be invoked from the command line by [installing the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then running the appropriate command.
 
 **metric-add FILEPATH**  
 &nbsp;&nbsp;&nbsp;&nbsp;adds a group of metrics from a json file  
