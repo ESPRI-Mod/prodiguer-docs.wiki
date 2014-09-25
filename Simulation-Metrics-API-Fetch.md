@@ -1,6 +1,6 @@
 ### Overview
 
-The **Fetch** method supports the retrieval of the full set of metrics associated with a group.  This supports metric processing use cases such as building metric visualisation user interfaces.  The result set can be filtered by specifying a metrics query filter [(see example)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/TEST_METRIC_GROUP_FILTER_02.json) in [the mongodb format](http://docs.mongodb.org/manual/tutorial/query-documents/).
+The **Fetch** method supports the retrieval of sets of metrics associated with a group.  This supports metric processing use cases such as building metric visualisation user interfaces.  The fetch result set can be filtered by specifying an optional query filter [(see example)](https://github.com/Prodiguer/prodiguer-docs/blob/master/api/metric/TEST_METRIC_GROUP_FILTER_02.json) in [the mongodb format](http://docs.mongodb.org/manual/tutorial/query-documents/).
 
 ### Command Line Interface
 The Fetch method can be invoked from the command line.  [Install the Prodiguer shell](https://github.com/Prodiguer/prodiguer-shell/wiki/How-to-administer-shell) and then run the following command:  
