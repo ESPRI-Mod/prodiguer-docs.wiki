@@ -7,8 +7,8 @@ The Delete method can be invoked from the command line.  [Install the Prodiguer 
 ```
 prodiguer metric-delete GROUP-ID [FILTER-FILEPATH]
 ```
-**GROUP-ID**: group identifier
-**FILTER-FILEPATH**: path to a metrics query filter file
+**GROUP-ID**: group identifier  
+**FILTER-FILEPATH**: path to a metrics query filter file  
 
 ### HTTP Interface
 POST  /api/1/metric/delete?group=GROUP-ID  
