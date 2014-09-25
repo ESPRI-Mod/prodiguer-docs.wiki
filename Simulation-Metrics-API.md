@@ -4,8 +4,6 @@
 
 [Delete](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Delete)
 
-[Delete-Lines](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Delete-Lines)
-
 [Fetch](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch)
 
 [Fetch-Columns](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-API-Fetch-Columns) 
