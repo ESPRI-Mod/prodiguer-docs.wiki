@@ -38,9 +38,9 @@ The API functions can be invoked from the command line by [installing the Prodig
 &#9;GROUP-ID: group identifier  
 
 **metric-fetch-count GROUP-ID [FILTER-FILEPATH]**  
-&#9;fetches number of lines within a metric group  
-&#9;GROUP-ID: group identifier  
-&#9;FILTER-FILEPATH: path to a metrics query filter file  
+&nbsp;&nbsp;fetches number of lines within a metric group  
+&nbsp;&nbsp;GROUP-ID: group identifier  
+&nbsp;&nbsp;FILTER-FILEPATH: path to a metrics query filter file  
 
 **metric-fetch-list**  
 &#9;lists all metric group names  
