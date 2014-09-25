@@ -7,6 +7,7 @@ The Add method can be invoked from the command line.  [Install the Prodiguer she
 ```
 prodiguer metric-add PATH-TO-METRIC-FILE
 ```
+**FILEPATH**: path to a metrics file  
 
 ### HTTP Interface  
 POST  /api/1/metric/add  
