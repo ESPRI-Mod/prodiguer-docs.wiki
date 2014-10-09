@@ -19,3 +19,6 @@ The PRODIGUER messaging platform supports the development of climate simulation 
 
 ## [Simulation Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics)
 The PRODIGUER web service API supports the persistence, validation and filtering of simulation metrics. This permits 3rd parties to construct online user interfaces without the need for back-end infrastructure.
+
+## [ES-DOC](https://github.com/Prodiguer/prodiguer-docs/wiki/ES-DOC)
+ES-DOC (Earth System Documentation) is a project dedicated to delivering an eco-system in support of Earth System Model (ESM) documentation (which has historically been a largely neglected activity within the ESM community).  Via PRODIGUER, the IPSL is a key long-term partner of the ES-DOC project.
