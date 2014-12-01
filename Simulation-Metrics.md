@@ -1,5 +1,5 @@
 ### Overview
-As simulations run within HPC environments there is the need to gather metrics, i.e. runtime information in the form of 2D matrices.  Such information can be used to drive reporting and visualization applications.
+As simulations run within HPC environments there is the need to gather metrics in the form of 2D matrices.  Each type of metrics contains standard information such as institute, model ...etc, and custom information specific to the type of metric being collected.  Such information can be used to drive reporting and visualization applications.
 
 ### Messaging Application ID
 **sim-metrics**
