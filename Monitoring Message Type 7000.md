@@ -11,7 +11,7 @@ Currently containing informations related to instrumentation content (eg. enviro
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
-* ** **actionName** - 
+* **actionName** -
 
 * **size_Mo** -
 
