@@ -13,12 +13,12 @@ Currently containing informations related to instrumentation content (eg. enviro
 
 * ** **actionName** - 
 
-* **size_Mo** -- 
+* **size_Mo** -
 
-* **duration_ms** -- 
+* **duration_ms** -
 
-* **throughput_Mo_s** -- 
+* **throughput_Mo_s** -
 
-* **dirFrom** -- 
+* **dirFrom** -
 
-* **dirTo** -- 
+* **dirTo** -
