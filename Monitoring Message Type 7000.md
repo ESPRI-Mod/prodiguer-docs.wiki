@@ -11,6 +11,14 @@ Currently containing informations related to instrumentation content (eg. enviro
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
+* ** **actionName** - 
 
+* **size_Mo** -- 
 
-"\"actionName\":\"${actionType}\",\"size_Mo\":\"${entitySizeMo}\",\"duration_ms\":\"${diff_ms}\",\"throughput_Mo_s\":\"${flux_Mo_s}\",\"dirFrom\":\"${dirFrom}\",\"dirTo\":\"${dirTo}\""
+* **duration_ms** -- 
+
+* **throughput_Mo_s** -- 
+
+* **dirFrom** -- 
+
+* **dirTo** -- 
