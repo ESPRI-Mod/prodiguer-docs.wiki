@@ -7,8 +7,8 @@ PopStack - a command has been successfully executed.
 ### Custom Fields
 * **command** - the command (plus parameters) that has been executed
 
-* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
 * **nesting** - the execution depth of the current call tree
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
