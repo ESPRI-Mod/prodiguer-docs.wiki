@@ -10,8 +10,8 @@ During simulation execution the [libIGCM](http://forge.ipsl.jussieu.fr/libigcm) 
 
 ### [Environment Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Environment-Metrics)
 
-HPC environment related metrics are gathered at each computing center during simulation execution.  The metrics are dispatched to the central Prodiguer MQ server where they are persisted and made available for downstream exploitation (e.g. visualizations).
+HPC environment related metrics are gathered at each computing center during simulation execution. The so called "environment metrics" are dispatched to the central Prodiguer MQ server where they are persisted and made available for downstream exploitation (e.g. visualizations).
 
 ### [Simulation Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics)
 
-TODO - short description
+Metrics characterizing simulations ability to reproduce observed climate are computed at each computing center during simulation execution. The so called "simulation metrics" are dispatched to the central Prodiguer MQ server where they are persisted and made available for downstream exploitation (e.g. visualizations).
