@@ -1,5 +1,5 @@
 ### Description
-Containing informations related to simulations metrics (eg. metrics+informations to identify the simulations).
+Containing informations related to simulations metrics. This means metrics values + informations necessary to understand what metric it is and how to index it.
 
 ### Standard Fields
 [Defined here](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
