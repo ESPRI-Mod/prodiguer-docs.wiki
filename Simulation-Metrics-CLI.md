@@ -6,6 +6,10 @@ The [API](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-AP
 &nbsp;&nbsp;&nbsp;&nbsp;adds a group of metrics from a json file  
 &nbsp;&nbsp;&nbsp;&nbsp;FILEPATH: path to a metrics file  
 
+**metric-add-batch DIRPATH**  
+&nbsp;&nbsp;&nbsp;&nbsp;adds a group of metrics from json files within a directory  
+&nbsp;&nbsp;&nbsp;&nbsp;FILEPATH: path to a directory containing metrics file  
+
 **metric-delete GROUP-ID [FILTER-FILEPATH]**  
 &nbsp;&nbsp;&nbsp;&nbsp;deletes a group of metrics  
 &nbsp;&nbsp;&nbsp;&nbsp;GROUP-ID: group identifier  
