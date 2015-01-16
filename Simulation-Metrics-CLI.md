@@ -42,5 +42,5 @@ The [API](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-AP
 &nbsp;&nbsp;&nbsp;&nbsp;formats metric files in readiness for upload  
 &nbsp;&nbsp;&nbsp;&nbsp;GROUP-ID: group identifier  
 &nbsp;&nbsp;&nbsp;&nbsp;FORMAT: format of input files (pcmdi | ipsl-extended)  
-&nbsp;&nbsp;&nbsp;&nbsp;INPUT-DIR: path to a metrics query filter file  
-&nbsp;&nbsp;&nbsp;&nbsp;OUTPUT-DIR: path to a metrics query filter file  
+&nbsp;&nbsp;&nbsp;&nbsp;INPUT-DIR: path to a directory containing unformatted metrics files   
+&nbsp;&nbsp;&nbsp;&nbsp;OUTPUT-DIR: path to a directory to which formatted files will be written  
