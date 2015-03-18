@@ -6,7 +6,7 @@
 Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.jussieu.fr/glipsl/SPPP.png)
 ***
 ## [1 ) Data request](https://github.com/Prodiguer/prodiguer-docs/wiki/data-request)
-## 2 ) Delete from process/.
+## [2 ) Delete from process/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Delete-from-process)
 ## 3 ) Merge output[12]/.
 ## 4 ) Remove overlaps
 ## 5 ) Time axis normalization
