@@ -1,6 +1,10 @@
 # CMIP5 post-processing pipeline
 
 ## [Overview](https://github.com/Prodiguer/prodiguer-docs/wiki/Pipeline-overview)
+![](http://dods.ipsl.jussieu.fr/glipsl/SPPP.png)
+
+Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.jussieu.fr/glipsl/SPPP.png)
+***
 ## [1 ) Data request](https://github.com/Prodiguer/prodiguer-docs/wiki/data-request)
 ## 2 ) Delete from process/.
 ## 3 ) Merge output[12]/.
