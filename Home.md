@@ -12,7 +12,7 @@ The PRODIGUER working team also provides support and assistance in the analysis 
 Synchro-data is a Python program supporting efficient discovery/authentication/download/orchestration processes from the distributed digital repositories of the ESGF Federation in an easy way (including CMIP5, CORDEX, ISI-MIP, obs4MIPs, EUCLIPSE, GeoMIP..).
 
 ## [Analysis stack](https://github.com/Prodiguer/prodiguer-docs/wiki/cmip5-analysis-stack)
-A set of specialized tools design to streamline and to ease analysis of data coming from the ESGF distributed digital repositories (efficient verification and compliant rewrite of time axis, detection of overlapping files, fast selection of available files based on user specifications ...
+A set of specialized tools design to streamline and to ease analysis of data coming from the ESGF distributed digital repositories (efficient verification and compliant rewrite of time axis, detection of overlapping files, fast selection of available files based on user specifications, etc.).
 
 ## [Messaging Platform](https://github.com/Prodiguer/prodiguer-docs/wiki/messaging)
 The PRODIGUER messaging platform supports the development of climate simulation downstream applications by providing a messaging transport and persistence layer. Current focuses are on simulation robustness and metrics collections.
