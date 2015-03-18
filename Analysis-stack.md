@@ -13,8 +13,8 @@ Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.juss
 ## [6 ) cdscan/xml aggregations](https://github.com/Prodiguer/prodiguer-docs/wiki/CDSCAN-aggregations)
 ## [7 ) Delete from merge/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Delete-from-merge)
 ## [8 ) Copy to merge/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Copy-to-merge)
-## 9 ) NetCDF latest symlink
-## 10 ) XML latest symlink
+## [9 ) NetCDF latest symlink](https://github.com/Prodiguer/prodiguer-docs/wiki/NetCDF-latest-symlink)
+## [10 ) XML latest symlink](https://github.com/Prodiguer/prodiguer-docs/wiki/XML-latest-symlink)
 ## 11 ) Build mapfiles
 ## 12 ) Publication on ESGF private archive
 
