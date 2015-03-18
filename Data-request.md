@@ -1,0 +1,3 @@
+Data can be added to CMIP5 CICLAD archive using synchro-data templates.
+
+synchro-data entirely manage this step of the pipeline called "synchro-data transfert" (sdt). Now each template run ESGF request to download needed data at the variable scale. Each variable is downloaded in the appropriated CMIP5 product (i.e., /prodigfs/esg/CMIP5/output[12]). When a variable is entirely downloaded a new event is committed to the synchro-data post-processing database. This event initizalizes the variable pipeline with a "waiting" status for the next step. 
