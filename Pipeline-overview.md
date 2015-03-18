@@ -1,5 +1,7 @@
 ![](http://dods.ipsl.jussieu.fr/glipsl/SPPP.png)
 
+Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.jussieu.fr/glipsl/SPPP.png)
+
 ***
 
 This pipeline is based on SQLite database that allows a **parallel**, **orderly** and **asynchronous** post-processing on CMIP5 files stored in `/prodigfs/esg/CMIP5/.`. In fact, the workflow is divided into **two related pipelines**: the **variable pipeline** and the **dataset one**. A CMIP5 dataset groups a version several variables. **A dataset cannot be processed if all its variables do not reach the end of the variable pipeline without errors.** 
