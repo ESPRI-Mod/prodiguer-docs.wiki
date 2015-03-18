@@ -1,0 +1,1 @@
+For a clearer experience, we decided to create latest symlink for `cdscan` aggregations.
