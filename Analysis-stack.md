@@ -18,4 +18,4 @@ Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.juss
 ## 11 ) Build mapfiles
 ## 12 ) Publication on ESGF private archive
 
-# Find THREDDS aggregations
+# [Find THREDDS aggregations](https://github.com/Prodiguer/cmip5-analysis-stack/tree/master/find_agg)
