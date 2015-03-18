@@ -7,8 +7,8 @@ Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.juss
 ***
 ## [1 ) Data request](https://github.com/Prodiguer/prodiguer-docs/wiki/data-request)
 ## [2 ) Delete from process/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Delete-from-process)
-## 3 ) Merge output[12]/.
-## 4 ) Remove overlaps
+## [3 ) Merge output[12]/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Merge-output%5B12%5D)
+## [4 ) Remove overlaps](https://github.com/Prodiguer/prodiguer-docs/wiki/Remove-overlaps)
 ## 5 ) Time axis normalization
 ## 6 ) cdscan/xml aggregations
 ## 7 ) Delete from merge/.
