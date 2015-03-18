@@ -9,10 +9,10 @@ Large size : [http://dods.ipsl.jussieu.fr/glipsl/SPPP.png](http://dods.ipsl.juss
 ## [2 ) Delete from process/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Delete-from-process)
 ## [3 ) Merge output[12]/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Merge-output%5B12%5D)
 ## [4 ) Remove overlaps](https://github.com/Prodiguer/prodiguer-docs/wiki/Remove-overlaps)
-## 5 ) Time axis normalization
-## 6 ) cdscan/xml aggregations
-## 7 ) Delete from merge/.
-## 8 ) Copy to merge/.
+## [5 ) Time axis normalization](https://github.com/Prodiguer/prodiguer-docs/wiki/Time-axis-normalization)
+## [6 ) cdscan/xml aggregations](https://github.com/Prodiguer/prodiguer-docs/wiki/CDSCAN-aggregations)
+## [7 ) Delete from merge/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Delete-from-merge)
+## [8 ) Copy to merge/.](https://github.com/Prodiguer/prodiguer-docs/wiki/Copy-to-merge)
 ## 9 ) NetCDF latest symlink
 ## 10 ) XML latest symlink
 ## 11 ) Build mapfiles
