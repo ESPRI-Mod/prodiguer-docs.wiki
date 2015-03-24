@@ -1,1 +1,0 @@
-This step only creates a hard link on `/prodigfs/esg/CMIP5/merge/.` of the processed variable. The status of the corresponding entry in the pipeline database is then set to `done`.
