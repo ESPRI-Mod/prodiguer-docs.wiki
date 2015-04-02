@@ -9,11 +9,13 @@ Received messages are persisted and drive downstream applications such as the Si
 ### Message Dictionary
 The dictionary of supported message types is defined [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Dictionary).
 
-### Message sequence meanings in terms of state property. We currently have four possible states (RUNNING, ERROR, COMPLETED and QUEUED):
-receiving 0000 or 1000 means RUNNING
-receiving 9999 means ERROR
-receiving 0100 means COMPLETED
-receiving 1100 but not 0100 means QUEUED
+### Message sequence meanings in terms of state property.
+
+We currently have four possible states (RUNNING, ERROR, COMPLETED and QUEUED):
+* receiving 0000 or 1000 means RUNNING
+* receiving 9999 means ERROR
+* receiving 0100 means COMPLETED
+* receiving 1100 but not 0100 means QUEUED
 
 A simulation can transition from any state to any other state (COMPLETED --> RUNNING, ERROR --> RUNNING and so on).
 
