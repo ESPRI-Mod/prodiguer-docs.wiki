@@ -17,7 +17,7 @@ We currently have four possible states (RUNNING, ERROR, COMPLETED and QUEUED):
 * receiving 0100 means COMPLETED
 * receiving 1100 but not 0100 means QUEUED
 
-A simulation can transition from any state to any other state (COMPLETED --> RUNNING, ERROR --> RUNNING and so on).
+A simulation can transition from any state to any other state.
 
 ### Web Application
 The web application can be accessed from [here](https://prodiguer-test-web.ipsl.fr/static/app.html).  Design details of the monitoring web application can be found [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Web-Application). 
