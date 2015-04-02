@@ -13,6 +13,6 @@ The RIA is constructed as a single HTML page which is rendered by an embedded ja
 The API is constructed as a python based web server application.  As well as the standard HTTP communication protocol it also supports the Web Sockets (WS) communication protocol thereby supporting the construction of real-time web applications that push notifications to connected clients over web socket channels.  The API leverages the following:
 * [python](http://python.org) - the general purpose programming language
 * [tornado](http://www.tornadoweb.org/en/stable/) - a Python web framework and asynchronous networking library
-* [PostgreSQL](http://www.postgresql.org/) - the world's most advanced open source database
+* [MongoDB](http://www.mongodb.org) - a NOSQL open source database  
+* [PostgreSQL](http://www.postgresql.org/) - a relational open source database  
 * [RabbitMQ](http://www.rabbitmq.com/) - messaging that just works
-
