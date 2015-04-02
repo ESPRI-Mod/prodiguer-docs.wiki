@@ -15,4 +15,4 @@ The API is constructed as a python based web server application.  As well as the
 * [tornado](http://www.tornadoweb.org/en/stable/) - a Python web framework and asynchronous networking library
 * [MongoDB](http://www.mongodb.org) - a NOSQL open source database  
 * [PostgreSQL](http://www.postgresql.org/) - a relational open source database  
-* [RabbitMQ](http://www.rabbitmq.com/) - an open source messaging server supporting (AMPQ)[http://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol]  
+* [RabbitMQ](http://www.rabbitmq.com/) - an open source messaging server supporting [AMPQ](http://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol)  
