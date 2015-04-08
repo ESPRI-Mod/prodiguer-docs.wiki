@@ -1,5 +1,5 @@
 ### Description
-PopStack - a command has been removed from the active job's stack.
+PopStack - a command has been executed and removed from the active command's stack.
 
 ### Standard Fields
 [Defined here](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
