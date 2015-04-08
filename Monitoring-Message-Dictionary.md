@@ -1,29 +1,156 @@
-The set of supported Simulation Monitoring message types are defined below.  The message codes are defined within a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type_monitoring.json).
+The set of supported Simulation Monitoring message types are defined below. The message codes are defined within a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type_monitoring.json).
 
-[0000 - Simulation initialisation (FirstInitialize)](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-0000)
+#### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields) are included in every message below.
 
-[0100 - Simulation end](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-0100)
+[0000 - Simulation initialisation](#0000)
 
-[1000 - Computing job starts](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-1000)
+[0100 - Simulation ends](#0100)
 
-[1100 - Computing job ends](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-1100)
+[1000 - Computing job starts](#1000)
 
-[2000 - Post-processing job starts](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-2000)
+[1100 - Computing job ends](#1100)
 
-[2100 - Post-processing job ends](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-2100)
+[2000 - Post-processing job starts](#2000)
 
-[3000 - Post-processing from checker job starts](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-3000)
+[2100 - Post-processing job ends](#2100)
 
-[3100 - Post-processing from checker job ends](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-3100)
+[3000 - Post-processing from checker job starts](#3000)
 
-[4000 - PushStack - a command has been placed upon the active command's stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-4000)
+[3100 - Post-processing from checker job ends](#3100)
 
-[5000 - PopStack - a command has been executed and removed from the active command's stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-5000)
+[4000 - PushStack - a command has been placed upon the active command's stack](#4000)
 
-[7000 - Test](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-7000)
+[5000 - PopStack - a command has been removed from the active command's stack](#5000)
 
-[8888 - CleanUp](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-8888)
+[7000 - Test](#7000)
 
-[9000 - PopStack Failure - an error occurred whilst executing a command](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-9000)
+[8888 - Cleanup](#8888)
 
-[9999 - FATAL - simulation has been stopped due to an error](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-9999)
+[9000 - PopStack Failure - an error occurred whilst executing a command](#9000)
+
+[9999 - FATAL - simulation has been stopped due to an error](#9999)
+
+#### Custom fields associated with specific message:
+
+<a name="0000"/>
+#### 0000 - Simulation initialisation (FirstInitialize)
+
+##### Custom Fields
+* **activity** - simulation activity (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/shared_activity.json))
+
+* **centre** - the computing centre where simulation is being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node.json))
+
+* **cumulPeriod** - the number of integration that has been done
+
+* **startDate** - date upon which the simulation starts
+
+* **endDate** - date upon which the simulation ends
+
+* **experiment** - experiment being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_experiment.json))
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **login** - computing centre operator login under which the simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_login.json))
+
+* **machine** - computing centre machine upon which simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_machine.json))
+
+* **model** - the climate model being executed (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_model.json))
+
+* **name** - the operator assigned simulation name
+
+* **nesting** - the execution depth of the current call tree
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_simulation_space.json))
+
+##### Attachments
+* **config card** - the simulation [.ini](http://en.wikipedia.org/wiki/INI_file) configuration file
+
+<a name="0100"/>
+#### 0100 - Simulation end
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="1000"/>
+#### 1000 - Computing job starts
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="1100"/>
+#### 1100 - Computing job ends
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="2000"/>
+#### 2000 - Post-processing job starts
+
+<a name="2100"/>
+#### 2100 - Post-processing job ends
+
+<a name="3000"/>
+#### 3000 - Post-processing from checker job starts
+
+<a name="3100"/>
+#### 3100 - Post-processing from checker job ends
+
+<a name="4000"/>
+#### 4000 - PushStack - a command has been placed upon the active command's stack
+
+##### Custom Fields
+* **command** - the command (plus parameters) to be executed
+
+* **nesting** - the execution depth of the current call tree
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="5000"/>
+#### 5000 - PopStack - a command has been executed and removed from the active command's stack
+
+##### Custom Fields
+* **command** - the command (plus parameters) that has been executed
+
+* **nesting** - the execution depth of the current call tree
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="7000"/>
+#### 7000 - Test
+
+<a name="8888"/>
+#### 8888 - CleanUp
+
+<a name="9000"/>
+#### 9000 - PopStack Failure - an error occurred whilst executing a command
+
+##### Custom Fields
+* **command** - the command (plus parameters) that failed
+
+* **nesting** - the execution depth of the current call tree
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="9999"/>
+#### 9999 - FATAL - simulation has been stopped due to an error
+
+##### Custom Fields
+* **nesting** - the execution depth of the current call tree
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
