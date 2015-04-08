@@ -8,9 +8,17 @@ The set of supported Simulation Monitoring message types are defined below.  The
 
 [1100 - Computing job ends](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-1100)
 
-[2000 - PushStack - a command has been placed upon the active command's stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-2000)
+[2000 - Post-processing job starts](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-2000)
 
-[3000 - PopStack - a command has been executed and removed from the active command's stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-3000)
+[2100 - Post-processing job ends](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-2100)
+
+[3000 - Post-processing from checker job starts](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-3000)
+
+[3100 - Post-processing from checker job ends](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-3100)
+
+[4000 - PushStack - a command has been placed upon the active command's stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-4000)
+
+[5000 - PopStack - a command has been executed and removed from the active command's stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-5000)
 
 [7000 - Test](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Type-7000)
 
