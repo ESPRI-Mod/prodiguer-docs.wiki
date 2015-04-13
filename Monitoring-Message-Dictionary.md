@@ -1,4 +1,4 @@
-The set of supported Simulation Monitoring message types are defined below. The message codes are defined within a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_type_monitoring.json).
+The set of supported Simulation Monitoring message types are defined below. The message codes are defined within a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/message_type).
 
 #### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields) are included in every message below.
 
