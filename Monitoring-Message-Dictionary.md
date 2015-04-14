@@ -20,13 +20,13 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [4000 - PushStack - a command has been placed upon the active command's stack](#4000)
 
-[5000 - PopStack - a command has been removed from the active command's stack](#5000)
+[4100 - PopStack - a command has been removed from the active command's stack](#4100)
+
+[4900 - PopStack Failure - an error occurred whilst executing a command](#4900)
 
 [7000 - Test](#7000)
 
 [8888 - Cleanup](#8888)
-
-[9000 - PopStack Failure - an error occurred whilst executing a command](#9000)
 
 [9999 - FATAL - simulation has been stopped due to an error](#9999)
 
@@ -115,11 +115,23 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
-<a name="5000"/>
-#### 5000 - PopStack - a command has been executed and removed from the active command's stack
+<a name="4100"/>
+#### 4100 - PopStack - a command has been executed and removed from the active command's stack
 
 ##### Custom Fields
 * **command** - the command (plus parameters) that has been executed
+
+* **nesting** - the execution depth of the current call tree
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="4900"/>
+#### 4900 - PopStack Failure - an error occurred whilst executing a command
+
+##### Custom Fields
+* **command** - the command (plus parameters) that failed
 
 * **nesting** - the execution depth of the current call tree
 
@@ -132,18 +144,6 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 <a name="8888"/>
 #### 8888 - CleanUp
-
-<a name="9000"/>
-#### 9000 - PopStack Failure - an error occurred whilst executing a command
-
-##### Custom Fields
-* **command** - the command (plus parameters) that failed
-
-* **nesting** - the execution depth of the current call tree
-
-* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 <a name="9999"/>
 #### 9999 - FATAL - simulation has been stopped due to an error
