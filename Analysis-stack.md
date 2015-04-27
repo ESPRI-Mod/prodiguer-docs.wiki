@@ -118,4 +118,4 @@ More details and to use our script as a stand-alone command-line: [https://githu
 * Unpublication with `esgunpublish --database-delete --no-republish`
 * All selected mapfiles are removed from `/home/esg-user/mapfiles/published/.`
 
-# [Find THREDDS aggregations](https://github.com/Prodiguer/cmip5-analysis-stack/tree/master/find_agg)
+# [Find THREDDS or XML aggregations](https://github.com/Prodiguer/cmip5-analysis-stack/tree/master/find_agg)
