@@ -16,11 +16,11 @@ Then, a python daemon, called a `worker` and supported by an API, asks the datab
 
 ## 1 ) Data request
 
-**`synda` is a python program managing discovery, authentication, certificate and download processes from the ESGF archives (​CMIP5 archive) in an easy way.** The download of files is achieved through the exploration of the ESGF data repositories governed by the configuration files in **which user defines its search criteria**. These criteria pertains to metadata attributes used for discovery of climate data. These attributes are defined by Data Reference Syntax (DRS). Thus, **a user can enter lists of values for variables, frequencies, experiments and ensemble numbers into a configuration as directed by already provided templates. Using these templates, `synchro-data` explores the ESGF nodes and download all the corresponding available files.** The program may be run regularly to download the possible new files.
+**`synda` is a python program managing discovery, authentication, certificate and download processes from the ESGF archives (​CMIP5 archive) in an easy way.** The download of files is achieved through the exploration of the ESGF data repositories governed by the configuration files in **which user defines its search criteria**. These criteria pertains to metadata attributes used for discovery of climate data. These attributes are defined by Data Reference Syntax (DRS). Thus, **a user can enter lists of values for variables, frequencies, experiments and ensemble numbers into a configuration as directed by already provided templates. Using these templates, `synda` explores the ESGF nodes and download all the corresponding available files.** The program may be run regularly to download the possible new files.
 
-**This step of the pipeline entirely refers to the download or transfert of CMIP5 files through `synchro-data` into `/prodigfs/esg/CMIP5/output[12]/.`**. This step is called `synda` transfert. **Each downloaded variable leads to a new event committed in the pipeline database.** This event initializes the variable pipeline with a `waiting` status for the first transition. If a dataset is discovered as a latest version, a dataset entry is create into the database. Consequently, **only the latest datasets are processed by the pipeline.**
+**This step of the pipeline entirely refers to the download or transfert of CMIP5 files through `synda` into `/prodigfs/esg/CMIP5/output[12]/.`**. This step is called `synda` transfert. **Each downloaded variable leads to a new event committed in the pipeline database.** This event initializes the variable pipeline with a `waiting` status for the first transition. If a dataset is discovered as a latest version, a dataset entry is create into the database. Consequently, **only the latest datasets are processed by the pipeline.**
 
-More about how submit a `synda` template: [http://forge.ipsl.jussieu.fr/prodiguer/wiki/docs/synchro-data](http://forge.ipsl.jussieu.fr/prodiguer/wiki/docs/synchro-data).
+More about how submit a `synda` template: [http://forge.ipsl.jussieu.fr/prodiguer/wiki/docs/synda](http://forge.ipsl.jussieu.fr/prodiguer/wiki/docs/synda).
 
 ## 2 ) Delete from process/.
 
@@ -84,7 +84,7 @@ Here starts the dataset pipeline, **only if CMIP5 variable of the corresponding 
 
 **This step creates a symlink pointing to the latest version of the dataset. It unlinks the previous latest symlink if exists.**
 
-We decided to build the pipeline with **a "full-slave" behavior regarding to "synchro-data transfert". It means that whatever the dataset, a latest symlink is created regardless its version. Consequently, only datasets flagged as "latest" are processed by the pipeline following the creation date in the case of version updates.**
+We decided to build the pipeline with **a "full-slave" behavior regarding to "synda transfert". It means that whatever the dataset, a latest symlink is created regardless its version. Consequently, only datasets flagged as "latest" are processed by the pipeline following the creation date in the case of version updates.**
 
 ## 10 ) XML latest symlink
 
