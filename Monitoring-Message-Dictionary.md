@@ -84,6 +84,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="1000"/>
 #### 1000 - Computing job starts
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 ##### Custom Fields
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
@@ -91,6 +93,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 <a name="1100"/>
 #### 1100 - Computing job ends
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
@@ -100,17 +104,27 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="2000"/>
 #### 2000 - Post-processing job starts
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 <a name="2100"/>
 #### 2100 - Post-processing job ends
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 <a name="3000"/>
 #### 3000 - Post-processing from checker job starts
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 <a name="3100"/>
 #### 3100 - Post-processing from checker job ends
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 <a name="4000"/>
 #### 4000 - PushStack - a command has been placed upon the active command's stack
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
 * **command** - the command (plus parameters) to be executed
@@ -124,6 +138,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="4100"/>
 #### 4100 - PopStack - a command has been executed and removed from the active command's stack
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 ##### Custom Fields
 * **command** - the command (plus parameters) that has been executed
 
@@ -135,6 +151,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 <a name="4900"/>
 #### 4900 - PopStack Failure - an error occurred whilst executing a command
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
 * **command** - the command (plus parameters) that failed
@@ -148,8 +166,12 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="7000"/>
 #### 7000 - Environment metrics
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 <a name="7100"/>
 #### 7100 - Simulation metrics
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Attachments
 * **json files** - 
@@ -157,8 +179,12 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="8888"/>
 #### 8888 - CleanUp
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 <a name="9999"/>
 #### 9999 - FATAL - simulation has been stopped due to an error
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
 * **nesting** - the execution depth of the current call tree
