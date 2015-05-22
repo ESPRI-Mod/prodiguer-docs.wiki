@@ -37,6 +37,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="0000"/>
 #### 0000 - Simulation initialisation (FirstInitialize)
 
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
 ##### Custom Fields
 * **activity** - simulation activity (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/shared_activity.json))
 
@@ -71,6 +73,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 <a name="0100"/>
 #### 0100 - Simulation end
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
