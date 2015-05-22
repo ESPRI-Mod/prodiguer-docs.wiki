@@ -147,6 +147,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="7100"/>
 #### 7100 - Simulation metrics
 
+##### Attachments
+* **json files** - 
+
 <a name="8888"/>
 #### 8888 - CleanUp
 
