@@ -24,7 +24,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [4900 - PopStack Failure - an error occurred whilst executing a command](#4900)
 
-[7000 - Test](#7000)
+[7000 - environment Metrics](#7000)
+
+[7100 - Simulation Metrics](#7100)
 
 [8888 - Cleanup](#8888)
 
@@ -140,7 +142,10 @@ The set of supported Simulation Monitoring message types are defined below. The 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 <a name="7000"/>
-#### 7000 - Test
+#### 7000 - Environment metrics
+
+<a name="7100"/>
+#### 7100 - Simulation metrics
 
 <a name="8888"/>
 #### 8888 - CleanUp
