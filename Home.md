@@ -8,7 +8,7 @@ At the interface between researchers and data, the PRODIGUER team is part of the
 
 The PRODIGUER working team also provides support and assistance in the analysis of data by developing and updating various tools within the reach of researchers.
 
-## [Data synchronization](https://github.com/Prodiguer/synda)
+## [SYNDA for Data synchronization](https://github.com/Prodiguer/synda)
 Synda is a Python program supporting efficient discovery/authentication/download/orchestration processes from the distributed digital repositories of the ESGF Federation in an easy way (including CMIP5, CORDEX, ISI-MIP, obs4MIPs, EUCLIPSE, GeoMIP..).
 
 ## [Analysis stack](https://github.com/Prodiguer/prodiguer-docs/wiki/Analysis-stack)
