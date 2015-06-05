@@ -14,6 +14,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [2100 - Post-processing job ends](#2100)
 
+[2900 - Post-processing job fails](#2900)
+
 [3000 - Post-processing from checker job starts](#3000)
 
 [3100 - Post-processing from checker job ends](#3100)
@@ -108,6 +110,11 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 <a name="2100"/>
 #### 2100 - Post-processing job ends
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+<a name="2900"/>
+#### 2900 - Post-processing job fails
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
