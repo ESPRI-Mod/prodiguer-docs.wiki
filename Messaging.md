@@ -8,10 +8,10 @@ The Prodiguer messaging platform is a distributed computing environment based up
 
 During simulation execution the [libIGCM](http://forge.ipsl.jussieu.fr/libigcm) runtime environment dispatches simulation monitoring messages to the central Prodiguer MQ server.  Received messages drive downstream applications such as the Simulation Monitoring web application or the Supervisor machine intelligence application.
 
-### [Environment Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Environment-Metrics)
-
-HPC environment related metrics are gathered at each computing center during simulation execution. The so called "environment metrics" are dispatched to the central Prodiguer MQ server where they are persisted and made available for downstream exploitation (e.g. visualizations).
-
 ### [Simulation Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics)
 
 Metrics characterizing simulations ability to reproduce observed climate are computed at each computing center during simulation execution. The so called "simulation metrics" are dispatched to the central Prodiguer MQ server where they are persisted and made available for downstream exploitation (e.g. visualizations).
+
+### [Environment Metrics](https://github.com/Prodiguer/prodiguer-docs/wiki/Environment-Metrics)
+
+HPC environment related metrics are gathered at each computing center during simulation execution. The so called "environment metrics" are dispatched to the central Prodiguer MQ server where they are persisted and made available for downstream exploitation (e.g. visualizations).
