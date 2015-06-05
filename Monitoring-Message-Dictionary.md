@@ -24,7 +24,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [4900 - PopStack Failure - an error occurred whilst executing a command](#4900)
 
-[7000 - environment Metrics](#7000)
+[7000 - Environment Metrics](#7000)
 
 [7100 - Simulation Metrics](#7100)
 
@@ -167,6 +167,23 @@ The set of supported Simulation Monitoring message types are defined below. The 
 #### 7000 - Environment metrics
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **actionName** -
+
+* **size_Mo** -
+
+* **duration_ms** -
+
+* **throughput_Mo_s** -
+
+* **dirFrom** -
+
+* **dirTo** -
 
 <a name="7100"/>
 #### 7100 - Simulation metrics
