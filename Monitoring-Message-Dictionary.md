@@ -68,6 +68,10 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
+* **accountingProject** - project providing computing hours
+
+* **jobWarningDelay** - requested job duration in seconds
+
 * **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_simulation_space.json))
 
 ##### Attachments
@@ -93,6 +97,10 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
+* **accountingProject** - project providing computing hours
+
+* **jobWarningDelay** - requested job duration in seconds
+
 <a name="1100"/>
 #### 1100 - Computing job ends
 
@@ -107,6 +115,10 @@ The set of supported Simulation Monitoring message types are defined below. The 
 #### 2000 - Post-processing job starts
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+* **accountingProject** - project providing computing hours
+
+* **jobWarningDelay** - requested job duration in seconds
 
 <a name="2100"/>
 #### 2100 - Post-processing job ends
@@ -196,6 +208,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 #### 7100 - Simulation metrics
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+* **metricsGroupName** : group name metrics should be pushed in
 
 ##### Attachments
 * **json files** - 
