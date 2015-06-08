@@ -1,6 +1,6 @@
 The following fields are considered standard and MUST be included with each message sent to the Prodiguer MQ platform:  
 
-* **msgApplication** - the messaging application (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_application.json))
+* **msgApplication** - the messaging application (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/message_application))
 
 * **msgCode** - the message type.  (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/message_type)).  
 
