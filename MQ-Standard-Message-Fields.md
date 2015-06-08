@@ -4,7 +4,7 @@ The following fields are considered standard and MUST be included with each mess
 
 * **msgCode** - the message type.  (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/message_type)).  
 
-* **msgProducer** - the message producer (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/mq_message_producer.json))
+* **msgProducer** - the message producer (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/message_producer))
 
 * **msgTimestamp** - a timestamp of nanosecond precision, e.g. 2014-08-29-12:15:29-014008175
 
