@@ -20,6 +20,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [3100 - Post-processing from checker job ends](#3100)
 
+[3900 - Post-processing from checker job ends](#3900)
+
 [4000 - PushStack - a command has been placed upon the active command's stack](#4000)
 
 [4100 - PopStack - a command has been removed from the active command's stack](#4100)
@@ -164,6 +166,16 @@ The set of supported Simulation Monitoring message types are defined below. The 
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)  
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)  
+
+<a name="3900"/>
+#### 3900 - Post-processing from checker job fails
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)  
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)  
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier) 
 
 <a name="4000"/>
 #### 4000 - PushStack - a command has been placed upon the active command's stack
