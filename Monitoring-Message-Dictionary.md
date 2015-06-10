@@ -20,7 +20,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [3100 - Post-processing from checker job ends](#3100)
 
-[3900 - Post-processing from checker job ends](#3900)
+[3900 - Post-processing from checker job fails](#3900)
 
 [4000 - PushStack - a command has been placed upon the active command's stack](#4000)
 
