@@ -44,9 +44,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
-* **activity** - simulation activity (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/shared_activity.json))
+* **activity** - simulation activity (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/activity))
 
-* **centre** - the computing centre where simulation is being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node.json))
+* **centre** - the computing centre where simulation is being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/compute_node))
 
 * **cumulPeriod** - the number of integration that has been done
 
@@ -54,15 +54,15 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **endDate** - date upon which the simulation ends
 
-* **experiment** - experiment being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_experiment.json))
+* **experiment** - experiment being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/experiment))
 
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
-* **login** - computing centre operator login under which the simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_login.json))
+* **login** - computing centre operator login under which the simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/compute_node_login))
 
-* **machine** - computing centre machine upon which simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_compute_node_machine.json))
+* **machine** - computing centre machine upon which simulation was run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/compute_node_machine))
 
-* **model** - the climate model being executed (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_model.json))
+* **model** - the climate model being executed (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/model))
 
 * **name** - the operator assigned simulation name
 
@@ -74,7 +74,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **jobWarningDelay** - requested job duration in seconds
 
-* **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-server/blob/master/src/prodiguer/cv/json/cnode_simulation_space.json))
+* **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/simulation_space))
 
 ##### Attachments
 * **config card** - the simulation [.ini](http://en.wikipedia.org/wiki/INI_file) configuration file
