@@ -5,4 +5,4 @@ HPC environment related metrics are gathered at each computing center during sim
 **env-metrics**
 
 ### Message Dictionary
-The dictionary of supported message types is defined [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Environment-Metrics-Message-Dictionary). 
+The dictionary of supported message types is defined [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Dictionary#7000). 
