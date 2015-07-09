@@ -9,6 +9,9 @@ Received messages are persisted and drive downstream applications such as the Si
 ### Message Dictionary
 The dictionary of supported message types is defined [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Dictionary).
 
+### Message Sequences
+Message sequences are described [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Sequences).
+
 ### Message sequence meanings in terms of state property.
 
 We currently have four possible states (RUNNING, ERROR, COMPLETED and QUEUED):
