@@ -9,6 +9,6 @@ The IPSL simulation runtime environment (libIGCM) has been extended to support t
 ### Message Dictionary
 The dictionary of supported message types is defined [here](https://github.com/Prodiguer/prodiguer-docs/wiki/Monitoring-Message-Dictionary#7100).
 
-### [CLI](https://github.com/Prodiguer/prodiguer-docs/wiki/Simulation-Metrics-CLI)
+### Command Line Interface
 The Prodiguer client python library supports a command line interface (CLI) that can be used to fetch, upload, & search simulation metrics.  Please refer to the Prodiguer client [installation](https://github.com/Prodiguer/prodiguer-client/blob/master/docs/installation.rst) and [usage](https://github.com/Prodiguer/prodiguer-client/blob/master/docs/usage.rst) notes for further information.
 
