@@ -1,7 +1,24 @@
-# Simple successful job
+## Simple - success
 
 0000  
 1000 1100  
 1000 1100  
 0100  
+
+## Simple - error
+
+0000  
+1000 1100  
+1000 4900(*N)  
+9999  
+
+## Continuation - success
+
+0000  
+1000 1100  
+1000 4900(*N)  
+9999  
+1000 1100  
+1000 1100  
+0100 
 
