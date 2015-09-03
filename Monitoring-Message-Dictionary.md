@@ -127,6 +127,16 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **jobWarningDelay** - requested job duration in seconds
 
+* **postProcessingName** -
+
+* **postProcessingDate** -
+
+* **postProcessingDimn** -
+
+* **postProcessingComp** -
+
+* **postProcessingFile** -
+
 <a name="2100"/>
 #### 2100 - Post-processing job ends
 
