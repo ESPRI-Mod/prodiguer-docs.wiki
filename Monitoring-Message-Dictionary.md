@@ -127,15 +127,15 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **jobWarningDelay** - requested job duration in seconds
 
-* **postProcessingName** -
+* **postProcessingName** - (like : rebuild_fromWorkdir)
 
-* **postProcessingDate** -
+* **postProcessingDate** - (like : 19801231)
 
-* **postProcessingDimn** -
+* **postProcessingDimn** - (like : Chunck3D)
 
-* **postProcessingComp** -
+* **postProcessingComp** - (like : ATM)
 
-* **postProcessingFile** -
+* **postProcessingFile** - (like : Post_1M_histmth)
 
 <a name="2100"/>
 #### 2100 - Post-processing job ends
