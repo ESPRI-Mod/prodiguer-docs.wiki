@@ -48,8 +48,6 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **centre** - the computing centre where simulation is being run (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/compute_node))
 
-* **cumulPeriod** - the number of integration that has been done
-
 * **startDate** - date upon which the simulation starts
 
 * **endDate** - date upon which the simulation ends
