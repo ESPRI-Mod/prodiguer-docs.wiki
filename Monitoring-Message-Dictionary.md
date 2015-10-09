@@ -12,7 +12,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [1900 - Computing jobs command failure](#1900)
 
-[1999 - Computing job FATAL - simulation has been stopped due to an error](#1999)
+[1999 - Computing job fails - FATAL simulation has been stopped due to an error](#1999)
 
 [2000 - Post-processing job starts](#2000)
 
@@ -20,7 +20,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [2900 - Post-processing jobs command failure](#2900)
 
-[2999 - Post-processing job fails](#2999)
+[2999 - Post-processing job fails - FATAL](#2999)
 
 [3000 - Post-processing from checker job starts](#3000)
 
@@ -28,21 +28,13 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [3900 - Post-processing from checker jobs command failure](#3900)
 
-[3999 - Post-processing from checker job fails](#3999)
-
-[4000 - PushStack - a command has been placed upon the active command's stack](#4000)
-
-[4100 - PopStack - a command has been removed from the active command's stack](#4100)
-
-[4900 - PopStack Failure - an error occurred whilst executing a command](#4900)
+[3999 - Post-processing from checker job fails - FATAL](#3999)
 
 [7000 - Environment Metrics](#7000)
 
 [7100 - Simulation Metrics](#7100)
 
 [8888 - Cleanup](#8888)
-
-[9999 - FATAL - simulation has been stopped due to an error](#9999)
 
 #### Custom fields associated with specific message:
 
