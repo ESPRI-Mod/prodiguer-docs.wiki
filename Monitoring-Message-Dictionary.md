@@ -111,6 +111,29 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
+<a name="1900"/>
+#### 1900 - PopStack Failure - an error occurred whilst executing a command
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+* **command** - the command (plus parameters) that failed
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="1999"/>
+#### 1999 - FATAL - simulation has been stopped due to an error
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
 <a name="2000"/>
 #### 2000 - Post-processing job starts
 
@@ -151,9 +174,22 @@ The set of supported Simulation Monitoring message types are defined below. The 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)  
 
 ##### Custom Fields
+* **command** - the command (plus parameters) that failed
+
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)  
 
-* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)  
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+<a name="2999"/>
+#### 2999 - FATAL - post-processing has been stopped due to an error
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 <a name="3000"/>
 #### 3000 - Post-processing from checker job starts
@@ -181,9 +217,22 @@ The set of supported Simulation Monitoring message types are defined below. The 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)  
 
 ##### Custom Fields
+* **command** - the command (plus parameters) that failed
+
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)  
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier) 
+
+<a name="3999"/>
+#### 3999 - FATAL - post-processing from checker has been stopped due to an error
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
 <a name="4000"/>
 #### 4000 - PushStack - a command has been placed upon the active command's stack
@@ -206,20 +255,6 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 ##### Custom Fields
 * **command** - the command (plus parameters) that has been executed
-
-* **nesting** - the execution depth of the current call tree
-
-* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-<a name="4900"/>
-#### 4900 - PopStack Failure - an error occurred whilst executing a command
-
-##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
-
-##### Custom Fields
-* **command** - the command (plus parameters) that failed
 
 * **nesting** - the execution depth of the current call tree
 
@@ -264,15 +299,3 @@ The set of supported Simulation Monitoring message types are defined below. The 
 #### 8888 - CleanUp
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
-
-<a name="9999"/>
-#### 9999 - FATAL - simulation has been stopped due to an error
-
-##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
-
-##### Custom Fields
-* **nesting** - the execution depth of the current call tree
-
-* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
