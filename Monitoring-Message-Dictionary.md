@@ -101,6 +101,10 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **jobWarningDelay** - requested job duration in seconds
 
+* **jobSchedulerID** - ID attributed by the scheduler to this job
+
+* **jobSubmissionPath** -  Submit directory and job localisation
+
 <a name="1100"/>
 #### 1100 - Computing job ends
 
@@ -147,6 +151,10 @@ The set of supported Simulation Monitoring message types are defined below. The 
 * **accountingProject** - project providing computing hours
 
 * **jobWarningDelay** - requested job duration in seconds
+
+* **jobSchedulerID** - ID attributed by the scheduler to this job
+
+* **jobSubmissionPath** -  Submit directory and job localisation
 
 * **postProcessingName** - (like : rebuild_fromWorkdir)
 
