@@ -20,7 +20,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [2900 - Post-processing jobs command failure](#2900)
 
-[2999 - Post-processing job fails - FATAL](#2999)
+[2999 - Post-processing job fails - FATAL post-processing has been stopped due to an error](#2999)
 
 [3000 - Post-processing from checker job starts](#3000)
 
@@ -28,7 +28,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [3900 - Post-processing from checker jobs command failure](#3900)
 
-[3999 - Post-processing from checker job fails - FATAL](#3999)
+[3999 - Post-processing from checker job fails - FATAL post-processing from checker has been stopped due to an error](#3999)
 
 [7000 - Environment Metrics](#7000)
 
@@ -229,34 +229,6 @@ The set of supported Simulation Monitoring message types are defined below. The 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 ##### Custom Fields
-
-* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-<a name="4000"/>
-#### 4000 - PushStack - a command has been placed upon the active command's stack
-
-##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
-
-##### Custom Fields
-* **command** - the command (plus parameters) to be executed
-
-* **nesting** - the execution depth of the current call tree
-
-* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
-
-<a name="4100"/>
-#### 4100 - PopStack - a command has been executed and removed from the active command's stack
-
-##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
-
-##### Custom Fields
-* **command** - the command (plus parameters) that has been executed
-
-* **nesting** - the execution depth of the current call tree
 
 * **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
