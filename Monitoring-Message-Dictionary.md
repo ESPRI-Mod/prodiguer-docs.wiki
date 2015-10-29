@@ -32,6 +32,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [7000 - Environment Metrics](#7000)
 
+[7010 - Project Metrics](#7010)
+
 [7100 - Simulation Metrics](#7100)
 
 [8888 - Cleanup](#8888)
@@ -263,6 +265,48 @@ The set of supported Simulation Monitoring message types are defined below. The 
 * **dirFrom** -
 
 * **dirTo** -
+
+<a name="7010"/>
+#### 7010 - Project metrics
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **Project.name** - name of the project we describe
+
+* **Project.centre** - centre on which the project is active
+
+* **Project.machine** - machine on which there is a resource allocation
+
+* **Project.node_type** - architecture on which there is a resource allocation
+
+* **Project.allocation** - amount of the allocation (hours)
+
+* **Project.start_date** - start date of the allocation
+
+* **Project.end_date** - end date of the allocation
+
+* **ConsumptionByProject.date** - date considered
+
+* **ConsumptionByProject.total** - amount of resources used at date for the above mentioned project. (hours)
+
+* **ConsumptionByLogin.login** - login considered
+
+* **ConsumptionByLogin.date** - date considered
+
+* **ConsumptionByLogin.total** - amount of resources used to date by the considered login within the considered project. (hours)
+
+* **OccupationStore.login** - login considered
+
+* **OccupationStore.date** - date considered
+
+* **OccupationStore.store_name** - name of the storage space
+
+* **OccupationStore.store_size** - space used by the considered login
 
 <a name="7100"/>
 #### 7100 - Simulation metrics
