@@ -276,37 +276,37 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
-* **Project.name** - name of the project we describe
+* **projectName** - name of the project we describe
 
-* **Project.centre** - centre on which the project is active
+* **projectCentre** - centre on which the project is active
 
-* **Project.machine** - machine on which there is a resource allocation
+* **projectMachine** - machine on which there is a resource allocation
 
-* **Project.node_type** - architecture on which there is a resource allocation
+* **projectNodeType** - architecture on which there is a resource allocation
 
-* **Project.allocation** - amount of the allocation (hours)
+* **projectAllocation** - amount of the allocation (hours)
 
-* **Project.start_date** - start date of the allocation
+* **projectStartDate** - start date of the allocation
 
-* **Project.end_date** - end date of the allocation
+* **projectEndDate** - end date of the allocation
 
-* **ConsumptionByProject.date** - date considered
+* **consumptionByProjectDate** - date considered
 
-* **ConsumptionByProject.total** - amount of resources used at date for the above mentioned project. (hours)
+* **consumptionByProjectTotal** - amount of resources used at date for the above mentioned project. (hours)
 
-* **ConsumptionByLogin.login** - login considered
+* **consumptionByLoginLogin** - login considered
 
-* **ConsumptionByLogin.date** - date considered
+* **consumptionByLoginDate** - date considered
 
-* **ConsumptionByLogin.total** - amount of resources used to date by the considered login within the considered project. (hours)
+* **consumptionByLoginTotal** - amount of resources used to date by the considered login within the considered project. (hours)
 
-* **OccupationStore.login** - login considered
+* **occupationStoreLogin** - login considered
 
-* **OccupationStore.date** - date considered
+* **occupationStoreDate** - date considered
 
-* **OccupationStore.store_name** - name of the storage space
+* **occupationStoreStoreName** - name of the storage space
 
-* **OccupationStore.store_size** - space used by the considered login
+* **occupationStoreStoreSize** - space used by the considered login (Go)
 
 <a name="7100"/>
 #### 7100 - Simulation metrics
