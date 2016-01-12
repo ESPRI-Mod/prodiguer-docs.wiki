@@ -36,6 +36,18 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [7100 - Simulation Metrics](#7100)
 
+[-8000 - Supervision : late job detection](#8000)
+
+[8001 - Supervision : late job but ok](#8001)
+
+[-8100 - Supervision formatter](#8100)
+
+[-8200 - Supervision dispatcher](#8200)
+
+[-8300 - Supervision verification](#8300)
+
+[-8400 - Supervision mail](#8400)
+
 [8888 - Cleanup](#8888)
 
 #### Custom fields associated with specific message:
@@ -318,6 +330,26 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 ##### Attachments
 * **json files** - 
+
+<a name="8000"/>
+#### -8000 - Supervision : late job detection (internal message)
+
+<a name="8001"/>
+#### 8001 - Supervision : the job is late but still running at HPC
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+<a name="8100"/>
+#### -8100 - Supervision formatter (internal message)
+
+<a name="8200"/>
+#### -8200 - Supervision dispatcher (internal message)
+
+<a name="8300"/>
+#### -8300 - Supervision verification (internal message) ?
+
+<a name="8400"/>
+#### -8400 - Supervision : mail to the user if the supervision fails (internal message) ?
 
 <a name="8888"/>
 #### 8888 - CleanUp
