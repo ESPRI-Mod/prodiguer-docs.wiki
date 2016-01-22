@@ -356,7 +356,7 @@ The set of supported Simulation Monitoring message types are defined below. The 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 <a name="8300"/>
-#### 8300 - Supervision verification (internal message) ?
+#### 8300 - Supervision verification ok.
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
