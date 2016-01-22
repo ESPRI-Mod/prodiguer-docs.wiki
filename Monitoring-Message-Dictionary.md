@@ -78,6 +78,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **name** - the operator assigned simulation name
 
+* **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/simulation_space))
+
 * **nesting** - the execution depth of the current call tree
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
@@ -86,7 +88,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **jobWarningDelay** - requested job duration in seconds
 
-* **space** - the simulation output space (validated against a [controlled vocabulary](https://github.com/Prodiguer/prodiguer-cv/tree/master/data/simulation_space))
+* **jobSchedulerID** - ID attributed by the scheduler to this job
+
+* **jobSubmissionPath** -  Submit directory and job localisation
 
 ##### Attachments
 * **config card** - the simulation [.ini](http://en.wikipedia.org/wiki/INI_file) configuration file
