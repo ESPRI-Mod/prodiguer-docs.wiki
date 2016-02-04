@@ -296,34 +296,6 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **projectCentre** - centre on which the project is active
 
-* **projectMachine** - machine on which there is a resource allocation
-
-* **projectNodeType** - architecture on which there is a resource allocation
-
-* **projectAllocation** - amount of the allocation (hours)
-
-* **projectStartDate** - start date of the allocation
-
-* **projectEndDate** - end date of the allocation
-
-* **consumptionByProjectDate** - date considered
-
-* **consumptionByProjectTotal** - amount of resources used at date for the above mentioned project. (hours)
-
-* **consumptionByLoginLogin** - login considered
-
-* **consumptionByLoginDate** - date considered
-
-* **consumptionByLoginTotal** - amount of resources used to date by the considered login within the considered project. (hours)
-
-* **occupationStoreLogin** - login considered
-
-* **occupationStoreDate** - date considered
-
-* **occupationStoreStoreName** - name of the storage space
-
-* **occupationStoreStoreSize** - space used by the considered login (Go)
-
 <a name="7100"/>
 #### 7100 - Simulation metrics
 
