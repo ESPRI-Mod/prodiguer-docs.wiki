@@ -296,6 +296,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **projectCentre** - centre on which the project is active
 
+##### Attachments
+* **consumption file** - from the IDRIS cpt command or the TGCC ccc_myproject command
+
 <a name="7100"/>
 #### 7100 - Simulation metrics
 
