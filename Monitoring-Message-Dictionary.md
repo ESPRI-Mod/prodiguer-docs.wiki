@@ -34,6 +34,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [7010 - Project Metrics](#7010)
 
+[7011 - Jobs status](#7011)
+
 [7100 - Simulation Metrics](#7100)
 
 [8000 - Supervision : late job detection](#8000)
@@ -298,6 +300,27 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 ##### Attachments
 * **consumption file** - from the IDRIS cpt command or the TGCC ccc_myproject command
+
+#### 7011 - Jobs status
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **projectName** - name of the project we describe
+
+* **projectCentre** - centre on which the project is active
+
+* **projectMachine** - machine we are descriibing
+
+* **projectNodeType** - machine node type when applicable
+
+* **totalRunning** - running jobs for this project
+
+* **totalPending** - pending jobs for this project
 
 <a name="7100"/>
 #### 7100 - Simulation metrics
