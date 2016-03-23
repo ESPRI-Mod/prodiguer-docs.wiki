@@ -294,13 +294,14 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
 
-* **projectName** - name of the project we describe
+* **accountingProject** - name of the project we describe
 
-* **projectCentre** - centre on which the project is active
+* **centre** - centre on which the project is active
 
 ##### Attachments
 * **consumption file** - from the IDRIS cpt command or the TGCC ccc_myproject command
 
+<a name="7011"/>
 #### 7011 - Jobs status
 
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
