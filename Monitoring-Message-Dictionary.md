@@ -8,6 +8,8 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 [1000 - Computing job starts](#1000)
 
+[1001 - Computing job updates](#1001)
+
 [1100 - Computing job ends](#1100)
 
 [1900 - Computing jobs command failure](#1900)
@@ -124,6 +126,22 @@ The set of supported Simulation Monitoring message types are defined below. The 
 * **jobSchedulerID** - ID attributed by the scheduler to this job
 
 * **jobSubmissionPath** -  Submit directory and job localisation
+
+<a name="1001"/>
+#### 1001 - Computing job updates
+
+##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
+
+##### Custom Fields
+* **jobuid** - the job [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **simuid** - the simulation [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
+* **PeriodDateBegin** - Simulated period's first day
+
+* **PeriodDateEnd** - Simulated period's last day
+
+* **CumulPeriod** - Number of simulated period (current one included)
 
 <a name="1100"/>
 #### 1100 - Computing job ends
