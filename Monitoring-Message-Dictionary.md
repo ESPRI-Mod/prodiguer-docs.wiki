@@ -360,6 +360,9 @@ The set of supported Simulation Monitoring message types are defined below. The 
 <a name="8001"/>
 #### 8001 - Supervision : the job is late but still running at HPC
 
+##### Custom Fields
+* **supervision_uid** - the supervision [universally unique identifier](http://en.wikipedia.org/wiki/Universally_unique_identifier)
+
 ##### [Standard Fields](https://github.com/Prodiguer/prodiguer-docs/wiki/MQ-Standard-Message-Fields)
 
 <a name="8100"/>
