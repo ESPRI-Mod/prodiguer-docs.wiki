@@ -96,6 +96,12 @@ The set of supported Simulation Monitoring message types are defined below. The 
 
 * **jobSubmissionPath** -  Submit directory and job localisation
 
+* **archivePath** - is R_OUT variable in libIGCM. Output tree located on ARCHIVE.
+
+* **storagePath** - is R_BUF variable in libIGCM.Output tree located on STORAGE (files waiting treatment, or file location when SpaceName=TEST).
+
+* **storageSmallPath** - is R_FIG variable in libIGCM  : Output tree located on STORAGE hosting figures (monitoring and atlas, and/or small files)
+
 ##### Attachments
 * **config card** - the simulation [.ini](http://en.wikipedia.org/wiki/INI_file) configuration file
 
